@@ -2,6 +2,7 @@
 We love pull requests. Here's a quick guide.
 
 1. Fork, then clone your fork:
+
   ```
   git clone git@github.com:your-username/frontend-bootstrap.git
   ```
