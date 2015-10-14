@@ -1,0 +1,39 @@
+### 0. Fork and clone
+On Github: Click the **Fork** button on the original repository. Then clone and setup your fork locally:
+```
+git clone https://github.com/**<your-username>**/frontend-bootstrap.git
+cd frontend-bootstrap
+git remote add upstream https://github.com/mirabeau-nl/frontend-bootstrap.git
+npm install
+```
+
+### 1. Do changes
+Make sure your commit and pull request will be only 1 feature addition or refactoring change, multiple different changes will not be accepted.
+```
+git commit
+git push
+```
+Read more: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+
+### 2. Update your fork
+```
+git fetch upstream
+git checkout master
+git rebase upstream/master
+```
+
+### 3. Squash your commits
+If you did multiple commits instead of one, you are required to squash them into a single commit. If you have, for example, 3 commits, this would be the way to do this:
+```
+git rebase -i HEAD~3
+```
+
+### 4. Push your changes to your fork
+```
+git push --force
+```
+
+### 5. Open Pull Request
+Open your fork on github, and click the **Pull Request** button. Review your changes, and write a great and humble PR introduction where you explain your changes in detail.
+
+Read more: https://github.com/blog/1943-how-to-write-the-perfect-pull-request
