@@ -27,6 +27,7 @@ If you did multiple commits instead of one, you are required to squash them into
 ```
 git rebase -i HEAD~3
 ```
+Read more: http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
 
 ### 4. Push your changes to your fork
 ```
