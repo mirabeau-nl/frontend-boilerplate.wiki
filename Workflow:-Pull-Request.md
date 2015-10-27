@@ -18,7 +18,6 @@ Read more: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
 ### 2. Update your fork
 ```
 git fetch upstream
-git checkout master
 git rebase upstream/master
 ```
 
