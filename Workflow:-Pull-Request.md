@@ -16,7 +16,7 @@ git push
 Read more: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
 
 ### 2. Update your fork
-* Make sure you are currently on the branch you'd like to merge to (git checkout <branch-name>)
+* Make sure you are currently on the branch you'd like to merge to (```git checkout <branch-name>```)
 ```
 git fetch upstream
 git rebase upstream/master
