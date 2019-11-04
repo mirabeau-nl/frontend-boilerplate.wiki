@@ -1,13 +1,13 @@
 ### 0. Fork and clone
-On Github: Click the **Fork** button on the original repository. Then clone and setup your fork locally:
+On Github: Click the **Fork** button on the original repository. Then clone and set up your fork locally:
 ```
 git clone https://github.com/**<your-username>**/frontend-bootstrap.git
-cd frontend-bootstrap
-git remote add upstream https://github.com/mirabeau-nl/frontend-bootstrap.git
+cd frontend-boilerplate
+git remote add upstream https://github.com/mirabeau-nl/frontend-boilerplate.git
 npm install
 ```
 
-### 1. Do changes
+### 1. Make changes
 Make sure your commit and pull request will be only 1 feature addition or refactoring change, multiple different changes will not be accepted.
 ```
 git commit
@@ -38,3 +38,7 @@ git push --force
 Open your fork on github, and click the **Pull Request** button. Review your changes, and write a great and humble PR introduction where you explain your changes in detail.
 
 Read more: https://github.com/blog/1943-how-to-write-the-perfect-pull-request
+
+***
+
+⚠ **Note that when updating your PR with new commits you should not squash them with your previous ones, as this will break references to previous commits made during reviews.**
