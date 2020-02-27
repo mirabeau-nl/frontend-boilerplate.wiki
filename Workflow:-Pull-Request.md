@@ -13,7 +13,9 @@ Make sure your commit and pull request will be only 1 feature addition or refact
 git commit
 git push
 ```
-Read more: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+
+We like to keep out Git messages standard. We use the Karma git commit messages style:
+https://karma-runner.github.io/4.0/dev/git-commit-msg.html
 
 ### 2. Update your fork
 Make sure you are currently on the branch you'd like to merge to (```git checkout <branch-name>```), then run:
