@@ -1,7 +1,7 @@
 ### 0. Fork and clone
 On Github: Click the **Fork** button on the original repository. Then clone and set up your fork locally:
 ```
-git clone https://github.com/**<your-username>**/frontend-bootstrap.git
+git clone https://github.com/**<your-username>**/frontend-boilerplate.git
 cd frontend-boilerplate
 git remote add upstream https://github.com/mirabeau-nl/frontend-boilerplate.git
 npm install
