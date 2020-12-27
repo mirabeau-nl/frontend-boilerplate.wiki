@@ -15,7 +15,7 @@ git push
 ```
 
 We like to keep out Git messages standard. We use the Karma git commit messages style:
-https://karma-runner.github.io/4.0/dev/git-commit-msg.html
+https://karma-runner.github.io/5.2/dev/git-commit-msg.html
 
 ### 2. Update your fork
 Make sure you are currently on the branch you'd like to merge to (```git checkout <branch-name>```), then run:
@@ -39,7 +39,7 @@ git push --force
 ### 5. Open Pull Request
 Open your fork on github, and click the **Pull Request** button. Review your changes, and write a great and humble PR introduction where you explain your changes in detail.
 
-Read more: https://github.com/blog/1943-how-to-write-the-perfect-pull-request
+Read more: https://github.blog/2015-01-21-how-to-write-the-perfect-pull-request/
 
 ***
 
